@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHCHK - Product Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ["Poppins", "Georgia", "serif"],
+              sans: ["Prata", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Thin divider lines */
+      .divider-right {
+        border-right: 1px solid #7c79882c;
+      }
+      .divider-left {
+        border-left: 1px solid #4d4a6821;
+      }
+
+      /* Strikethrough price */
+      .price-strike {
+        text-decoration: line-through;
+        color: #666;
+      }
+
+      /* Size selector */
+      .size-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        transition: all 0.2s;
+        background: transparent;
+        color: #000;
+      }
+      .size-btn:hover {
+        background: #000;
+        color: #fff;
+      }
+      .size-btn.active {
+        background: #000;
+        color: #fff;
+      }
+
+      /* Smooth scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Image hover zoom */
+      .hero-img-container {
+        overflow: hidden;
+      }
+      .hero-img {
+        transition: transform 0.6s ease;
+      }
+      .hero-img-container:hover .hero-img {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body class="bg-white text-black font-sans antialiased"></body>
+</html>
